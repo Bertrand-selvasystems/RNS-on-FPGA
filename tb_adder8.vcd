@@ -1,0 +1,469 @@
+$date
+	Fri Oct  3 16:58:02 2025
+$end
+$version
+	Questa Intel Starter FPGA Edition Version 2021.2
+$end
+$timescale
+	1ps
+$end
+
+$scope module tb_adder8 $end
+$var reg 1 ! clk $end
+$var reg 1 " rst_n $end
+$var reg 8 # in_byte [7:0] $end
+$var reg 1 $ in_valid $end
+$var wire 1 % in_ready $end
+$var wire 1 & out_byte [7] $end
+$var wire 1 ' out_byte [6] $end
+$var wire 1 ( out_byte [5] $end
+$var wire 1 ) out_byte [4] $end
+$var wire 1 * out_byte [3] $end
+$var wire 1 + out_byte [2] $end
+$var wire 1 , out_byte [1] $end
+$var wire 1 - out_byte [0] $end
+$var wire 1 . out_valid $end
+$var reg 1 / out_ready $end
+$var integer 32 0 wr_ptr $end
+$var integer 32 1 rd_ptr $end
+$var reg 3 2 bp [2:0] $end
+$var integer 32 3 i $end
+$var reg 8 4 lfsr [7:0] $end
+
+$scope task push_expected $end
+$var reg 8 5 x [7:0] $end
+$upscope $end
+
+$scope task send_byte $end
+$var reg 8 6 v [7:0] $end
+$upscope $end
+
+$scope module dut $end
+$var wire 1 7 clk $end
+$var wire 1 8 rst_n $end
+$var wire 1 9 in_byte [7] $end
+$var wire 1 : in_byte [6] $end
+$var wire 1 ; in_byte [5] $end
+$var wire 1 < in_byte [4] $end
+$var wire 1 = in_byte [3] $end
+$var wire 1 > in_byte [2] $end
+$var wire 1 ? in_byte [1] $end
+$var wire 1 @ in_byte [0] $end
+$var wire 1 A in_valid $end
+$var wire 1 % in_ready $end
+$var reg 8 B out_byte [7:0] $end
+$var reg 1 C out_valid $end
+$var wire 1 D out_ready $end
+$var reg 8 E x0 [7:0] $end
+$var reg 1 F v0 $end
+$var wire 1 G s1_ready $end
+$var reg 1 H v1 $end
+$var reg 3 I r5 [2:0] $end
+$var reg 3 J r7 [2:0] $end
+$var reg 4 K r9 [3:0] $end
+$var wire 1 L H [3] $end
+$var wire 1 M H [2] $end
+$var wire 1 N H [1] $end
+$var wire 1 O H [0] $end
+$var wire 1 P L [3] $end
+$var wire 1 Q L [2] $end
+$var wire 1 R L [1] $end
+$var wire 1 S L [0] $end
+$var reg 1 T v2 $end
+$var reg 3 U r5_op [2:0] $end
+$var reg 3 V r7_op [2:0] $end
+$var reg 4 W r9_op [3:0] $end
+$var reg 1 X v3 $end
+$var reg 1 Y v4 $end
+$var reg 12 Z S [11:0] $end
+$var reg 9 [ X [8:0] $end
+$var reg 8 \ y4 [7:0] $end
+$var reg 8 ] y5 [7:0] $end
+$var reg 1 ^ v5 $end
+$var wire 1 _ s5_ready $end
+
+$scope function mod5_nibble $end
+$upscope $end
+
+$scope function lut_2H_mod7 $end
+$upscope $end
+
+$scope function lut_L_mod7 $end
+$upscope $end
+
+$scope function mod7_nibble $end
+$upscope $end
+
+$scope function lut_7H_mod9 $end
+$upscope $end
+
+$scope function lut_L_mod9 $end
+$upscope $end
+
+$scope function mod9_nibble $end
+$upscope $end
+
+$scope function add5_2 $end
+$upscope $end
+
+$scope function add7_2 $end
+$upscope $end
+
+$scope function add9_2 $end
+$upscope $end
+
+$scope function T5 $end
+$upscope $end
+
+$scope function T7 $end
+$upscope $end
+
+$scope function T9 $end
+$upscope $end
+
+$scope function reduce315 $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+b0 #
+0$
+x/
+bx B
+xC
+bx E
+xF
+xH
+bx I
+bx J
+bx K
+xT
+bx U
+bx V
+bx W
+xX
+xY
+bx Z
+bx [
+bx \
+bx ]
+x^
+bx 5
+bx 6
+bx 2
+bx 4
+b0 0
+b0 1
+bx 3
+1%
+x-
+x,
+x+
+x*
+x)
+x(
+x'
+x&
+x.
+1G
+xO
+xN
+xM
+xL
+xS
+xR
+xQ
+xP
+x_
+xD
+0A
+0@
+0?
+0>
+0=
+0<
+0;
+0:
+09
+08
+07
+$end
+#5000
+1!
+17
+0F
+b0 E
+0H
+b0 I
+b0 J
+b0 K
+0T
+b0 U
+b0 V
+b0 W
+0X
+0Y
+b0 Z
+b0 [
+b0 \
+0^
+b0 ]
+0C
+b0 B
+1/
+b0 2
+1_
+0.
+0-
+0,
+0+
+0*
+0)
+0(
+0'
+0&
+0O
+0N
+0M
+0L
+0S
+0R
+0Q
+0P
+1D
+#10000
+0!
+07
+#15000
+1!
+17
+#20000
+0!
+07
+#25000
+1!
+17
+#30000
+0!
+07
+#35000
+1!
+17
+1"
+b100101 6
+18
+#40000
+0!
+07
+#45000
+1!
+17
+b100101 5
+b1 0
+b1 2
+b100101 #
+1$
+1@
+1>
+1;
+1A
+#50000
+0!
+07
+#55000
+1!
+17
+b11001000 6
+1F
+b100101 E
+b10 2
+0$
+1N
+1S
+1Q
+0A
+#60000
+0!
+07
+#65000
+1!
+17
+b11001000 5
+b10 0
+0F
+1H
+b10 I
+b10 J
+b1 K
+b11 2
+b11001000 #
+1$
+0@
+0>
+1=
+0;
+1:
+19
+1A
+#70000
+0!
+07
+#75000
+1!
+17
+b11111110 6
+1T
+b100 U
+b100 V
+b11 W
+1F
+b11001000 E
+0H
+b100 2
+0$
+0N
+1M
+1L
+0S
+0Q
+1P
+0A
+#80000
+0!
+07
+#85000
+1!
+17
+b11111110 5
+b11 0
+0F
+1H
+b0 I
+b100 J
+b10 K
+0T
+1X
+b100011000100 Z
+b101 2
+b11111110 #
+1$
+1?
+1>
+1<
+1;
+1A
+#90000
+0!
+07
+#95000
+1!
+17
+b11111111 6
+0X
+1Y
+b100111 [
+1T
+b10 U
+b110 V
+b100 W
+1F
+b11111110 E
+0H
+b110 2
+0$
+1O
+1N
+1R
+1Q
+0A
+#100000
+0!
+07
+#105000
+1!
+17
+b11111111 5
+b100 0
+0F
+1H
+b100 I
+b10 J
+0T
+1^
+1X
+b101010100010 Z
+0Y
+b111 2
+0/
+b11111111 #
+1$
+0D
+1@
+1A
+0_
+#110000
+0!
+07
+#115000
+1!
+17
+b0 3
+b0 6
+1C
+0X
+1Y
+b11001010 [
+b100111 \
+1T
+b1 U
+b100 V
+1F
+b11111111 E
+0H
+b0 2
+0$
+1.
+1S
+0A
+#120000
+0!
+07
+#125000
+1!
+17
+b0 5
+b101 0
+0F
+1H
+b0 I
+b11 J
+b11 K
+0T
+1X
+b100001100010 Z
+0Y
+b1 2
+1/
+b0 #
+1$
+1D
+0@
+0?
+0>
+0=
+0<
+0;
+0:
+09
+1A
+1_
+#130000
+0!
+07
+#135000
+1!
+17

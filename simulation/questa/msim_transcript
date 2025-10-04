@@ -1,0 +1,107 @@
+# Reading pref.tcl
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2021.2 win64 Apr 14 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do adder8_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Intel Starter FPGA Edition-64 vmap 2021.2 Lib Mapping Utility 2021.04 Apr 14 2021
+# vmap work rtl_work 
+# Copying D:/APPLICATIONS/intelFPGA_lite/22.1std/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+H:/PROJETS/FPGA\ RNS {H:/PROJETS/FPGA RNS/adder8.v}
+# Questa Intel Starter FPGA Edition-64 vlog 2021.2 Compiler 2021.04 Apr 14 2021
+# Start time: 14:43:30 on Oct 04,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+H:/PROJETS/FPGA RNS" H:/PROJETS/FPGA RNS/adder8.v 
+# -- Compiling module adder8
+# 
+# Top level modules:
+# 	adder8
+# End time: 14:43:30 on Oct 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+cd "H:/PROJETS/FPGA RNS"
+# reading modelsim.ini
+vlib work
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+vmap work work
+# Questa Intel Starter FPGA Edition-64 vmap 2021.2 Lib Mapping Utility 2021.04 Apr 14 2021
+# vmap work work 
+# Modifying modelsim.ini
+
+vlog adder8.v
+# Questa Intel Starter FPGA Edition-64 vlog 2021.2 Compiler 2021.04 Apr 14 2021
+# Start time: 14:43:45 on Oct 04,2025
+# vlog -reportprogress 300 adder8.v 
+# -- Compiling module adder8
+# 
+# Top level modules:
+# 	adder8
+# End time: 14:43:46 on Oct 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vlog tb_adder8.v
+# Questa Intel Starter FPGA Edition-64 vlog 2021.2 Compiler 2021.04 Apr 14 2021
+# Start time: 14:43:46 on Oct 04,2025
+# vlog -reportprogress 300 tb_adder8.v 
+# -- Compiling module tb_adder8
+# 
+# Top level modules:
+# 	tb_adder8
+# End time: 14:43:46 on Oct 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+
+vsim -voptargs=+acc -onfinish stop work.tb_adder8
+# vsim -voptargs="+acc" -onfinish stop work.tb_adder8 
+# Start time: 14:43:46 on Oct 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading work.tb_adder8(fast)
+# Loading work.adder8(fast)
+
+view wave
+# .main_pane.wave.interior.cs.body.pw.wf
+# Nettoyage de la fenêtre pour repartir à zéro
+delete wave *
+
+# Ajout des signaux essentiels (tous au niveau DUT)
+add wave -unsigned -decimal sim:/tb_adder8/dut/in_byte
+add wave                   sim:/tb_adder8/dut/in_valid
+add wave -unsigned -decimal sim:/tb_adder8/dut/out_byte
+add wave                   sim:/tb_adder8/dut/out_valid
+
+add wave -unsigned -decimal sim:/tb_adder8/dut/r5
+add wave -unsigned -decimal sim:/tb_adder8/dut/r7
+add wave -unsigned -decimal sim:/tb_adder8/dut/r9
+
+add wave -unsigned -decimal sim:/tb_adder8/dut/r5_op
+add wave -unsigned -decimal sim:/tb_adder8/dut/r7_op
+add wave -unsigned -decimal sim:/tb_adder8/dut/r9_op
+
+add wave -unsigned -decimal sim:/tb_adder8/dut/S
+add wave -unsigned -decimal sim:/tb_adder8/dut/X
+
+# Ajoute le signal d'horloge si tu veux le timing pipeline
+add wave sim:/tb_adder8/dut/clk
+
+run -all
+# OK !
+# ** Note: $finish    : tb_adder8.v(85)
+#    Time: 5265 ns  Iteration: 1  Instance: /tb_adder8
+# Break in Module tb_adder8 at tb_adder8.v line 85
+
+# Causality operation skipped due to absence of debug database file

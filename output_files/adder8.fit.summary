@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Oct  4 14:41:17 2025
+Quartus Prime Version : 22.1std.2 Build 922 07/20/2023 SC Lite Edition
+Revision Name : adder8
+Top-level Entity Name : adder8
+Family : Cyclone IV E
+Device : EP4CE6E22C8
+Timing Models : Final
+Total logic elements : 244 / 6,272 ( 4 % )
+    Total combinational functions : 243 / 6,272 ( 4 % )
+    Dedicated logic registers : 71 / 6,272 ( 1 % )
+Total registers : 71
+Total pins : 22 / 92 ( 24 % )
+Total virtual pins : 0
+Total memory bits : 0 / 276,480 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 30 ( 0 % )
+Total PLLs : 0 / 2 ( 0 % )

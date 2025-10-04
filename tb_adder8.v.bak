@@ -1,0 +1,27 @@
+`timescale 1ns/1ps
+module tb_adder8;
+    reg  signed [7:0] a, b;
+    wire signed [8:0] sum;
+
+    adder8 dut(.a(a), .b(b), .sum(sum));
+
+    initial begin
+        // Test simple : a=37, b=42
+        a = 8'sd37;  b = 8'sd42;
+        #10;
+        $display("a=%0d b=%0d sum=%0d", a, b, sum);  // Affiche 79
+
+        // Test négatif
+        a = -8'sd50;  b = 8'sd15;
+        #10;
+        $display("a=%0d b=%0d sum=%0d", a, b, sum);  // Affiche -35
+
+        // Test overflow
+        a = 8'sd120; b = 8'sd120;
+        #10;
+        $display("a=%0d b=%0d sum=%0d", a, b, sum);  // Affiche 240
+
+        // Fin de simulation
+        $finish;
+    end
+endmodule

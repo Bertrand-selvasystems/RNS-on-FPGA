@@ -1,0 +1,93 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "out_byte[0]",
+					"strict" : false
+				},
+				{
+					"name" : "out_byte[1]",
+					"strict" : false
+				},
+				{
+					"name" : "out_byte[2]",
+					"strict" : false
+				},
+				{
+					"name" : "out_byte[3]",
+					"strict" : false
+				},
+				{
+					"name" : "out_byte[4]",
+					"strict" : false
+				},
+				{
+					"name" : "out_byte[5]",
+					"strict" : false
+				},
+				{
+					"name" : "out_byte[6]",
+					"strict" : false
+				},
+				{
+					"name" : "out_byte[7]",
+					"strict" : false
+				},
+				{
+					"name" : "out_valid",
+					"strict" : false
+				},
+				{
+					"name" : "rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "out_ready",
+					"strict" : false
+				},
+				{
+					"name" : "in_byte[0]",
+					"strict" : false
+				},
+				{
+					"name" : "in_valid",
+					"strict" : false
+				},
+				{
+					"name" : "in_byte[4]",
+					"strict" : false
+				},
+				{
+					"name" : "in_byte[1]",
+					"strict" : false
+				},
+				{
+					"name" : "in_byte[5]",
+					"strict" : false
+				},
+				{
+					"name" : "in_byte[2]",
+					"strict" : false
+				},
+				{
+					"name" : "in_byte[6]",
+					"strict" : false
+				},
+				{
+					"name" : "in_byte[3]",
+					"strict" : false
+				},
+				{
+					"name" : "in_byte[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

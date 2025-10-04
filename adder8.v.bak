@@ -1,0 +1,7 @@
+module 8bits_addition (
+    input  wire signed [7:0] a,
+    input  wire signed [7:0] b,
+    output wire signed [8:0] sum
+);
+    assign sum = a + b;
+endmodule

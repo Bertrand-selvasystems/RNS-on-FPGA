@@ -1,0 +1,107 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.2 2021.04, Apr 14 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/Bertrand/Desktop/FPGA
+T_opt
+!s110 1759581827
+VhB7d38SZ8hA4Uif=H][lZ2
+Z2 04 9 4 work tb_adder8 fast 0
+=1-2a07013d09f4-68e11683-133-acc
+Z3 !s124 OEM10U2 
+Z4 o-quiet -auto_acc_if_foreign -work work +acc
+Z5 tCvgOpt 0
+n@_opt
+Z6 OL;O;2021.2;73
+T_opt1
+!s110 1759350233
+V@1NQ3X4o4[Q=SY_Ocmhd<1
+R2
+=1-2a07013d09f4-68dd8dd9-32-6974
+R3
+R4
+R5
+n@_opt1
+R6
+R1
+vadder8
+Z7 !s110 1759581826
+!i10b 1
+!s100 e<M=[>=a1iS^_f`>Y239:1
+IA;7<Y<U8mkThQ`8goKA500
+Z8 dH:/PROJETS/FPGA RNS
+w1759519557
+8adder8.v
+Fadder8.v
+!i122 22
+L0 4 281
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2021.2;73
+r1
+!s85 0
+31
+!s108 1759581825.000000
+!s107 adder8.v|
+!s90 -reportprogress|300|adder8.v|
+!i113 0
+Z11 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R5
+vtb_adder8
+R7
+!i10b 1
+!s100 fEOhA9Nc?OgjN3C:57;zc2
+In8z_B;c6kge2o6N52=SI]1
+R8
+w1759504415
+Z12 8tb_adder8.v
+Z13 Ftb_adder8.v
+!i122 23
+L0 4 84
+R9
+R10
+r1
+!s85 0
+31
+!s108 1759581826.000000
+Z14 !s107 tb_adder8.v|
+Z15 !s90 -reportprogress|300|tb_adder8.v|
+!i113 0
+R11
+R5
+vtb_rns_demo
+!s110 1759498540
+!i10b 1
+!s100 m;jj0Y8<DX4gLN8HM[zbO1
+I4IMBEI0ai9JCWm@XX7TTf1
+R8
+w1759498284
+R12
+R13
+!i122 9
+L0 4 53
+R9
+R10
+r1
+!s85 0
+31
+!s108 1759498540.000000
+R14
+R15
+!i113 0
+R11
+R5
