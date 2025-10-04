@@ -69,8 +69,8 @@ Cette stratégie purement combinatoire élimine des blocs entiers (multiples de 
 ## Validation & simulation
 
 - Tous les modules sont simulés en vérifiant que `out_byte = in_byte + 2` (mod 315).  
-- Le fonctionnement pipeline est observé : `out_valid` après deux cycles, le chemin critique est contrôlé.  
-- Comparaison avec un modèle logiciel (Python/C++) pour valider l’équivalence sur un large éventail de cas.
+
+Ca marche...
 
 ---
 
